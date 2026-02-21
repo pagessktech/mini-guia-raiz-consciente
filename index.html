@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Gracias por tu compra! - Mini Guía Raíz Consciente</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5F7F6A',
+                        secondary: '#9DB8A0',
+                        dark: '#000000',
+                        body: '#2B2B2B',
+                        white: '#FFFFFF',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fafafa; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="text-body flex flex-col min-h-screen items-center justify-center py-10">
+
+    <main class="max-w-2xl mx-auto px-6 text-center w-full">
+        
+        <!-- Icono Superior -->
+        <div class="w-20 h-20 bg-white text-primary rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-gray-100">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+        </div>
+
+        <h1 class="text-4xl md:text-5xl mb-4 text-dark font-bold">¡Pago Exitoso!</h1>
+        <p class="text-body mb-8 text-lg leading-relaxed font-medium">
+            Muchas gracias por confiar en Raíz Consciente.
+        </p>
+        
+        <!-- MENSAJE IMPORTANTE ANTI-SPAM -->
+        <div class="bg-[#FFF8F0] border border-[#FDEBCE] p-5 rounded-xl mb-8 max-w-md mx-auto text-left shadow-sm">
+            <p class="text-secondary text-sm font-bold mb-2 flex items-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                Importante:
+            </p>
+            <p class="text-body text-sm leading-relaxed">
+                Para recibir la <strong>Mini Guía</strong> y tu <strong>kit imprimible de regalo</strong>, confirmá tu email abajo. <br><br>
+                <strong>Si no ves el mail en tu bandeja de entrada, revisá la carpeta de "Promociones" o "Spam" y movelo a "Principal" para no perderte nada.</strong>
+            </p>
+        </div>
+        
+        <!-- INTEGRACIÓN MAILERLITE -->
+        <div class="bg-white p-8 md:p-10 rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-100 max-w-md mx-auto text-left relative">
+            
+            <!-- Estilos MailerLite Modificados -->
+            <style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1771504");</style>
+            <style type="text/css">
+            .ml-form-embedSubmitLoad { display: inline-block; width: 20px; height: 20px; }
+            .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+            .ml-form-embedSubmitLoad:after {
+              content: " "; display: block; width: 11px; height: 11px; margin: 1px; border-radius: 50%; border: 4px solid #fff;
+              border-color: #ffffff #ffffff #ffffff transparent; animation: ml-form-embedSubmitLoad 1.2s linear infinite;
+            }
+            @keyframes ml-form-embedSubmitLoad { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+            #mlb2-37472329.ml-form-embedContainer { box-sizing: border-box; display: table; margin: 0 auto; position: static; width: 100% !important; }
+            #mlb2-37472329.ml-form-embedContainer h4 {
+                color: #000000; font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; margin: 0 0 8px 0; text-align: left;
+            }
+            #mlb2-37472329.ml-form-embedContainer p {
+                color: #2B2B2B; font-family: 'Inter', sans-serif; font-size: 14.5px; font-weight: 400; line-height: 1.5; margin: 0 0 24px 0; text-align: left;
+            }
+            #mlb2-37472329.ml-form-embedContainer .ml-form-embedWrapper { background-color: transparent; border-width: 0px; width: 100%; display: inline-block !important; }
+            #mlb2-37472329.ml-form-embedContainer .ml-form-fieldRow input {
+                background-color: #ffffff !important; color: #333333 !important; border-color: #e5e7eb; border-radius: 8px !important;
+                border-style: solid !important; border-width: 1px !important; font-family: 'Inter', sans-serif; font-size: 15px !important;
+                padding: 14px 16px !important; width: 100% !important; box-sizing: border-box !important; transition: border-color 0.2s;
+            }
+            #mlb2-37472329.ml-form-embedContainer .ml-form-fieldRow input:focus { outline: none; border-color: #5F7F6A; }
+            #mlb2-37472329.ml-form-embedContainer .ml-form-embedSubmit button {
+                background-color: #5F7F6A !important; border: none !important; border-radius: 8px !important; color: #ffffff !important;
+                cursor: pointer; font-family: 'Inter', sans-serif !important; font-size: 16px !important; font-weight: 600 !important;
+                padding: 14px !important; width: 100% !important; box-sizing: border-box !important; transition: background-color 0.3s ease; margin-top: 10px;
+            }
+            #mlb2-37472329.ml-form-embedContainer .ml-form-embedSubmit button:hover { background-color: #4a6353 !important; }
+            #mlb2-37472329.ml-form-embedContainer .ml-form-embedSubmit button.loading { display: none; }
+            .ml-error input { border-color: red!important; }
+            </style>
+
+            <div id="mlb2-37472329" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-37472329">
+              <div class="ml-form-align-center">
+                <div class="ml-form-embedWrapper embedForm">
+                  
+                  <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
+                    <div class="ml-form-embedContent">
+                        <!-- TÍTULOS ADAPTADOS A LA MINI GUÍA -->
+                        <h4>Mini Guía + Regalo</h4>
+                        <p>Agrega tu email aquí abajo para recibir el material en PDF.</p>
+                    </div>
+                    <!-- REEMPLAZAR EL ACTION CON EL LINK ESPECÍFICO DE ESTA LISTA EN MAILERLITE SI ES NECESARIO -->
+                    <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2086787/forms/180035296589514271/subscribe" data-code="" method="post" target="_blank">
+                      <div class="ml-form-formContent">
+                          <div class="ml-form-fieldRow ml-last-item">
+                            <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
+                              <input aria-label="email" aria-required="true" type="email" class="form-control" data-inputmask="" name="fields[email]" placeholder="Tu correo electrónico" autocomplete="email">
+                            </div>
+                          </div>
+                      </div>
+                      <input type="hidden" name="ml-submit" value="1">
+                      <div class="ml-form-embedSubmit">
+                          <!-- BOTÓN ADAPTADO -->
+                          <button type="submit" class="primary">Enviar Material</button>
+                        <button disabled="disabled" style="display: none;" type="button" class="loading">
+                          <div class="ml-form-embedSubmitLoad"></div>
+                          <span class="sr-only">Cargando...</span>
+                        </button>
+                      </div>
+                      <input type="hidden" name="anticsrf" value="true">
+                    </form>
+                  </div>
+
+                  <div class="ml-form-successBody row-success" style="display: none">
+                    <div class="ml-form-successContent">
+                        <h4>¡Gracias!</h4>
+                          <p>Tu registro fue exitoso. La Mini Guía y tu regalo están en camino a tu casilla de correo.</p>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer interno de la tarjeta -->
+            <div class="mt-8 text-center border-t border-gray-50 pt-6">
+                <p class="text-xs text-gray-400 font-medium tracking-wide">&copy; 2026 Alimentación Consciente.</p>
+            </div>
+
+          <script>
+            function ml_webform_success_37472329() {
+              var $ = ml_jQuery || jQuery;
+              $('.ml-subscribe-form-37472329 .row-success').show();
+              $('.ml-subscribe-form-37472329 .row-form').hide();
+            }
+          </script>
+          <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v95037e5bac78f29ed026832ca21a7c7b" type="text/javascript"></script>
+          <script>
+              fetch("https://assets.mailerlite.com/jsonp/2086787/forms/180035296589514271/takel")
+          </script>
+            
+        </div>
+        
+        <!-- Botón volver al inicio -->
+        <div class="mt-12 mb-8">
+            <a href="index.html" class="text-sm text-secondary hover:text-primary transition font-medium flex items-center justify-center gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+                </svg>
+                Volver al inicio
+            </a>
+        </div>
+    </main>
+
+</body>
+</html>
